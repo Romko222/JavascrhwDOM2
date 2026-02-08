@@ -1,0 +1,12 @@
+.gallery {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  padding: 0;
+
+  img {
+    display: block;
+    width: 200px;
+    height: auto;
+  }
+}
